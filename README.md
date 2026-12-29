@@ -124,3 +124,7 @@ npm run preview
 ## CI/CD
 
 GitHub Actions Workflow (`.github/workflows/ci.yml`) baut das Projekt bei Push/PR automatisch.
+
+## Homelab CI runners
+
+General CI jobs run in the `homelab-public` organization runner group. Public repositories never use `homelab-private`. Existing private deployment boundaries are preserved. A matching online runner must be available; otherwise jobs queue. Publishing jobs with provider-specific runner requirements are reviewed separately.
